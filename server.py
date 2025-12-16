@@ -41,4 +41,4 @@ def favorite_movies():
   movies = ['ธี่หยด','ข้างบ้าน','สาธุ','มินเนี่ยน','อิท']
   return render_template('favorite_movies.html',
                         title=title,
-                        movies=movies)
+                        movies=movies) 
